@@ -138,7 +138,7 @@ app.listen(PORT, () => {
 **Test it:** run `npm start`, then open `http://localhost:3000`. You'll see whatever `index.html` contains — an error page until Step 6, because the current `index.html` is a placeholder. Stop the server with `Ctrl+C` before editing.
 
 ```diff
-[ ] Step 3 done
+[x] Step 3 done
 ```
 
 ---
@@ -195,7 +195,7 @@ Body in markdown here...
 **Test it (step 11 required):** once a post exists, run `npm start`, open `http://localhost:3000/api/posts`, and you'll see the raw JSON in your browser.
 
 ```diff
-[ ] Step 4 done
+[x] Step 4 done
 ```
 
 ---
@@ -267,7 +267,7 @@ wss.on('connection', (socket) => {
 | Browser opens a WebSocket       | Becomes a chat participant              |
 
 ```diff
-[ ] Step 5 done
+[x] Step 5 done
 ```
 
 ---
@@ -309,7 +309,7 @@ Note the pattern, which all three pages share:
 - `<script>` tags at the **end** of `<body>`, so the page HTML exists by the time the JS runs
 
 ```diff
-[ ] Step 6 done
+[x] Step 6 done
 ```
 
 ---
@@ -347,7 +347,7 @@ Note the pattern, which all three pages share:
 The whole page is just a `<div id="posts">` container — `blog.js` fills it with posts later.
 
 ```diff
-[ ] Step 7 done
+[x] Step 7 done
 ```
 
 ---
@@ -397,7 +397,7 @@ The whole page is just a `<div id="posts">` container — `blog.js` fills it wit
 Two stages: first the **join form** (pick a nickname), then the **chat room** (message history + input). The `.hidden` class (added in Step 9) keeps the chat room invisible until you join.
 
 ```diff
-[ ] Step 8 done
+[x] Step 8 done
 ```
 
 ---
@@ -505,7 +505,7 @@ button:hover { background: #1e40af; }
 Sections, in order: reset → basics → nav → page layout → blog → chat. `.hidden` is the class that keeps the chat room off-screen until you join. Play with the colors later — the structure is what matters.
 
 ```diff
-[ ] Step 9 done
+[x] Step 9 done
 ```
 
 ---
@@ -614,7 +614,7 @@ function escapeHtml(text) {
 - **Security note:** `escapeHtml()` is important — without it, someone could type HTML into the chat and break the page for everyone (that's called an XSS attack). Never inject raw user text into the page.
 
 ```diff
-[ ] Step 10 done
+[x] Step 10 done
 ```
 
 ---
@@ -664,7 +664,7 @@ line 3+: markdown body
 4. Refresh `blog.html` — the post appears automatically, no HTML editing, no server restart
 
 ```diff
-[ ] Step 11 done
+[x] Step 11 done
 ```
 
 ---

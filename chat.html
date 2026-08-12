@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat | tannieworld</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a href="chat.html" data-nav="chat">Chat</a>
+    </nav>
+
+    <main class="chat-layout">
+        <h1>Chat</h1>
+
+        <form id="join-form">
+            <input type="text" id="nickname" placeholder="Pick a nickname" required>
+            <button type="submit">Join chat</button>
+        </form>
+
+        <section id="chat-room" class="hidden">
+            <div id="messages"></div>
+            <form id="message-form">
+                <input type="text" id="message-input" placeholder="Type a message..." required>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/chat.js"></script>
+</body>
+</html>
