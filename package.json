@@ -1,0 +1,14 @@
+{
+  "name": "tannieworld",
+  "version": "1.0.0",
+  "description": "A 3-page site: home, blog, and real-time chat",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.18.0",
+    "marked": "^12.0.2"
+  }
+}
